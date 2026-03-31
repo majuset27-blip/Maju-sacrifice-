@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Denúncia Cibernética</title>
+
+<!-- FONTES BONITAS -->
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+/* FUNDO ESTRELAS ROXAS */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(#a855f7 1px, transparent 1px);
+  background-size: 25px 25px;
+  animation: estrelas 8s linear infinite;
+  opacity: 0.25;
+  z-index: -1;
+}
+
+@keyframes estrelas {
+  from { transform: translateY(0); }
+  to { transform: translateY(-40px); }
+}
+
+/* SIMBOLO TOPO */
+.simbolo {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 20px;
+  color: #a855f7;
+  margin-top: 20px;
+  text-shadow: 0 0 10px #a855f7;
+}
+
+/* TÍTULO */
+h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 50px;
+  color: #a855f7;
+  margin: 10px 0 30px;
+  text-shadow: 0 0 15px #a855f7, 0 0 25px #a855f7;
+}
+
+/* CAIXA */
+.box {
+  background: rgba(20, 0, 40, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 420px;
+  margin: auto;
+  box-shadow: 0 0 25px #a855f7;
+}
+
+/* INPUTS */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+}
+
+/* FILE */
+input[type="file"] {
+  background: white;
+  color: black;
+}
+
+/* BOTÃO */
+button {
+  background: linear-gradient(45deg, #a855f7, #7e22ce);
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 12px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #a855f7;
+}
+
+/* INSTAGRAM */
+.insta {
+  margin-top: 20px;
+}
+
+.insta a {
+  color: #a855f7;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* RODAPÉ */
+footer {
+  margin-top: 40px;
+  font-family: 'Orbitron', sans-serif;
+  color: #a855f7;
+  font-size: 20px;
+  text-shadow: 0 0 10px #a855f7;
+}
+</style>
+
+</head>
+<body>
+
+<div class="simbolo">
+  ✦ † sacrifice † ✦
+</div>
+
+<h1>Denúncia Cibernética</h1>
+
+<div class="box">
+  <h3>Envie sua denúncia</h3>
+
+  <form action="https://formspree.io/f/SEU_ID_AQUI" method="POST" enctype="multipart/form-data">
+
+    <input type="text" name="rede" placeholder="@ do Instagram ou outra rede" required>
+
+    <textarea name="denuncia" rows="5" placeholder="Explique a denúncia..." required></textarea>
+
+    <input type="file" name="arquivo" accept="image/*,video/*" multiple>
+
+    <button type="submit">Enviar Denúncia</button>
+
+  </form>
+
+  <div class="insta">
+    📲 <a href="https://www.instagram.com/m4juzinha4?igsh=azhnNnd1azBydzVp" target="_blank">
+      Acesse meu Instagram
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  ✦ Maju sacrifice ✦
+</footer>
+
+</body>
+</html>
